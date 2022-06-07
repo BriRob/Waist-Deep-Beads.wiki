@@ -1,1 +1,1 @@
-Welcome to the Waistdeep-Beads wiki!
+Welcome to the Waist Deep Beads wiki!
