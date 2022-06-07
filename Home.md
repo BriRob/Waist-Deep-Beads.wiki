@@ -4,6 +4,6 @@ Welcome to the Waist Deep Beads wiki!
 
 [MVP Feature List](https://github.com/BriRob/Waistdeep-Beads/wiki/MVP-Feature-List)
 
-[User Stories] (https://github.com/BriRob/Waistdeep-Beads/wiki/User-Stories)
+[User Stories](https://github.com/BriRob/Waistdeep-Beads/wiki/User-Stories)
 
-[Wireframes] (https://github.com/BriRob/Waistdeep-Beads/wiki/Wireframes)
+[Wireframes](https://github.com/BriRob/Waistdeep-Beads/wiki/Wireframes)
