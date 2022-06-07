@@ -1,4 +1,4 @@
-Welcome to the Waist Deep Beads wiki!
+## Welcome to the Waist Deep Beads wiki!
 
 [Database Schema](https://github.com/BriRob/Waistdeep-Beads/wiki/Database-Schema)
 
