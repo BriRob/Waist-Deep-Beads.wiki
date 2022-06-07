@@ -4,10 +4,13 @@
 
 
 ## One Waistbead Product
-<img width="821" alt="WDB-OneProduct" src="https://user-images.githubusercontent.com/95938897/172406271-6a3ecb66-1feb-4734-8ac5-036600349a43.png">
+<img width="821" alt="WDB-OneProduct" src="https://user-images.githubusercontent.com/95938897/172423349-e532942b-3215-48d1-85b6-ecbb66bc4de8.png">
 
 
 ## Reviews
+<img width="821" alt="WDB-Reviews" src="https://user-images.githubusercontent.com/95938897/172423647-7796516b-5ffb-41e3-b510-af3357859b40.png">
+
+
 ## Search
 
 # Front End Routes
