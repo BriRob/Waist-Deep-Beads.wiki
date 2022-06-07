@@ -1,16 +1,23 @@
 # Wireframes
+
 ## Splash Page / All Waistbead products
-<img width="820" alt="Screen Shot 2022-06-07 at 9 51 07 AM" src="https://user-images.githubusercontent.com/95938897/172400041-db376f6c-c33a-4a89-83aa-7a27b247f7ec.png">
+<img width="769" alt="WDB-Splash" src="https://user-images.githubusercontent.com/95938897/172431751-d1cf330b-bd3a-43d5-85e3-91fbddd8af98.png">
+
 
 
 ## One Waistbead Product
-<img width="821" alt="WDB-OneProduct" src="https://user-images.githubusercontent.com/95938897/172423349-e532942b-3215-48d1-85b6-ecbb66bc4de8.png">
+
+<img width="768" alt="WDB-OneProduct" src="https://user-images.githubusercontent.com/95938897/172431785-ea0640c8-01c3-4a00-aab6-e02317deea96.png">
+
 
 
 ## Reviews
-<img width="821" alt="WDB-Reviews" src="https://user-images.githubusercontent.com/95938897/172423647-7796516b-5ffb-41e3-b510-af3357859b40.png">
+
+<img width="772" alt="WDB-Reviews" src="https://user-images.githubusercontent.com/95938897/172431828-85450d02-e69b-4ff2-97c6-85fad791c8ab.png">
 
 
-## Search
+## Categories
+
+<img width="770" alt="WDB-Categories" src="https://user-images.githubusercontent.com/95938897/172431876-39e95cc8-5e21-44ed-8779-f17d02c4580d.png">
 
 # Front End Routes
