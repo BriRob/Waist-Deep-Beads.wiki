@@ -42,12 +42,12 @@
 
 
 # 7. Bonus - Future Additions
-## Orders
-## Cart
-## Favorites
-## Colors
-## Bead Types
-## Reply To Reviews
-## Blog Page (for admin user, comments from other users on the blog)
+* Orders
+* Cart
+* Favorites
+* Colors
+* Bead Types
+* Reply To Reviews
+* Blog Page (for admin user, comments from other users on the blog)
 
 
