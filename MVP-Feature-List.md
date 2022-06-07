@@ -42,6 +42,7 @@
 
 
 # 7. Bonus - Future Additions
+* Search
 * Orders
 * Cart
 * Favorites
