@@ -1,4 +1,3 @@
-# Wireframes
 
 ## Splash Page / All Waist Bead products
 <img width="769" alt="WDB-Splash" src="https://user-images.githubusercontent.com/95938897/172431751-d1cf330b-bd3a-43d5-85e3-91fbddd8af98.png">
