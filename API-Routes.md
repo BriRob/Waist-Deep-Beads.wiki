@@ -14,3 +14,17 @@ Edit, PUT
 
 Delete, DELETE
 * /api/waistbeads/<int:bead_id>/delete
+
+## Reviews
+
+All for one wb, GET
+* /api/reviews/<int:bead_id>
+
+Create review for one wb with current user, POST
+* /api/reviews/<int:bead_id>/<int:auth_id>/new
+
+Edit, PUT
+* /api/reviews/<int:rev_id>/edit
+
+Delete, DELETE
+* /api/reviews/<int:rev_id>/delete
